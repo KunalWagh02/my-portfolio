@@ -206,19 +206,20 @@
             <a href="https://www.linkedin.com/in/kunal-wagh-b02649437/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>View profile ↗</strong></a>
           </div>
         </div>
-        <form class="contact-form" id="contact-form">
-          <div class="demo-alert"><strong>DEMO FORM</strong><span>Database / backend connectivity has not been added. Submitting will not send a message.</span></div>
-          <label for="name">Your name</label>
-          <input id="name" name="name" type="text" placeholder="Enter your name" required>
-          <label for="email">Email address</label>
-          <input id="email" name="email" type="email" placeholder="you@example.com" required>
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="4" placeholder="Write a message..." required></textarea>
-          <button class="button button-primary submit-button" type="submit">Test demo form <span>↗</span></button>
-          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
+        <section id="contact"><h2>Contact Me</h2>
+ <p>Your details will be stored privately and used to reply
+ to your message. Do not submit sensitive information.</p>
+ <form id="contact-form" method="post"
+ action="YOUR_WEB_APP_EXEC_URL">
+ <label for="name">Name</label>
+ <input id="name" name="name" required maxlength="100">
+ <label for="email">Email</label>
+ <input id="email" name="email" type="email" required maxlength="254">
+ <label for="message">Message</label>
+ <textarea id="message" name="message" required maxlength="2000"></textarea>
+ <button type="submit">Send Message</button>
+ </form>
+</section>
   </main>
 
   <footer class="footer">
